@@ -1,0 +1,44 @@
+
+text,expected_topic
+"I watched a new movie yesterday.",movies_entertainment
+"Ee film tumba chennagide.",movies_entertainment
+"My favourite actor is very talented.",movies_entertainment
+"Naanu cinema nodide.",movies_entertainment
+"ಈ ಹಾಡು ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ.",movies_entertainment
+"She is listening to a song.",movies_entertainment
+"I want to eat some food.",food_drinks
+"Naanu coffee kudiyuttiddene.",food_drinks
+"Tea is my favourite drink.",food_drinks
+"I am hungry and need lunch.",food_drinks
+"ಅಮ್ಮ ಊಟ ಮಾಡುತ್ತಿದ್ದಾರೆ.",food_drinks
+"Nanage ಕಾಫಿ beku.",food_drinks
+"My computer is running slowly.",technology
+"I bought a new mobile phone.",technology
+"Software development is interesting.",technology
+"This app is very useful.",technology
+"The internet connection is slow.",technology
+"ನನ್ನ ಮೊಬೈಲ್ ಚೆನ್ನಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತಿದೆ.",technology
+"My college is near my house.",education
+"Students are preparing for the exam.",education
+"I study every evening.",education
+"The teacher explained the lesson.",education
+"My school is very big.",education
+"ನಾಳೆ ಪರೀಕ್ಷೆ ಇದೆ.",education
+"The weather is pleasant today.",weather
+"It may rain tomorrow.",weather
+"It is very sunny outside.",weather
+"Today is extremely hot.",weather
+"The weather is cold this morning.",weather
+"ಇಂದು ತುಂಬಾ ಮಳೆ ಬರುತ್ತಿದೆ.",weather
+"I play cricket every weekend.",sports
+"Football is a popular sport.",sports
+"Our team won the match.",sports
+"The player scored a goal.",sports
+"ನಮ್ಮ ತಂಡ ಗೆದ್ದಿತು.",sports
+"We watched a cricket match yesterday.",sports
+"I am going home now.",other/unknown
+"My friend called me yesterday.",other/unknown
+"ನಾನು ಮನೆಗೆ ಹೋಗುತ್ತಿದ್ದೇನೆ.",other/unknown
+"Please close the window.",other/unknown
+"ನನಗೆ ಇಂದು ತುಂಬಾ ಸಂತೋಷವಾಗಿದೆ.",other/unknown
+"The train arrived early.",other/unknown

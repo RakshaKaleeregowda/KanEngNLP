@@ -1,0 +1,11 @@
+,precision,recall,f1-score,support
+movies_entertainment,1.0,1.0,1.0,6.0
+food_drinks,1.0,1.0,1.0,6.0
+technology,1.0,1.0,1.0,6.0
+education,1.0,1.0,1.0,6.0
+weather,1.0,1.0,1.0,6.0
+sports,1.0,1.0,1.0,6.0
+other/unknown,1.0,1.0,1.0,6.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,42.0
+weighted avg,1.0,1.0,1.0,42.0

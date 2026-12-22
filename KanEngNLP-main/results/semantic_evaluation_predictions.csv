@@ -1,0 +1,31 @@
+sentence1,sentence2,human_similarity,model_similarity
+Naanu ee movie tumba ishta patte.,I really liked this movie.,5,0.35148323
+Naanu ee movie tumba ishta patte.,ನನಗೆ ಈ ಸಿನಿಮಾ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು.,5,0.3001627
+Naanu coffee kudiyuttiddene.,I am drinking coffee.,5,0.65848064
+Avanu school ge hoguttane.,He goes to school.,5,0.63257694
+Male baruttide.,It is raining.,5,0.31069553
+Nange hasivu agide.,I am feeling hungry.,5,0.27887923
+Nanage Kannada gothu.,I know Kannada.,5,0.7212837
+Avlu chennagi haaduttale.,She sings beautifully.,5,0.11658133
+Naanu manege hoguttiddene.,I am going home.,5,0.27411532
+Indu tumba bisilu ide.,It is very sunny today.,5,0.2023789
+Naanu ee movie nodide.,I watched this movie.,4,0.5050942
+Avanu football aaduttane.,He plays football.,4,0.6551962
+Nange music kelodu ishta.,I enjoy listening to music.,4,0.257829
+Avlu college alli oduttale.,She studies in college.,4,0.3923941
+Bus late agide.,The bus is delayed.,4,0.8089741
+Naanu oota madide.,I had my lunch.,3,0.29052946
+Avanu pustaka oduttiddane.,He is writing a letter.,2,0.3091713
+Nanage tea beku.,I want coffee.,2,0.5461582
+Indu male baruttide.,Yesterday it rained.,3,0.39440146
+Avanu Bengaluru alli iddane.,He lives in Mysuru.,2,0.4867703
+Naanu ee movie ishta patte.,I hate this movie.,2,0.14645982
+Avlu tumba khushi agiddale.,She is very sad.,2,0.17146343
+Nange nidde baruttide.,I am feeling energetic.,2,0.19602536
+Cricket nange ishta.,I enjoy watching football.,3,0.18202037
+Naanu software engineer.,I work as a teacher.,2,0.14743352
+Naanu ee movie nodide.,The weather is very hot today.,1,0.09123852
+Avanu mane alli iddane.,The computer is not working.,1,0.04902329
+Nange hasivu agide.,The sky is blue.,1,0.11610891
+Bus stop hatra ide.,I like eating pizza.,1,-0.038703106
+Indu chennagide.,The database query failed.,1,-0.05515716

@@ -1,0 +1,8 @@
+,movies_entertainment,food_drinks,technology,education,weather,sports,other/unknown
+movies_entertainment,6,0,0,0,0,0,0
+food_drinks,0,6,0,0,0,0,0
+technology,0,0,6,0,0,0,0
+education,0,0,0,6,0,0,0
+weather,0,0,0,0,6,0,0
+sports,0,0,0,0,0,6,0
+other/unknown,0,0,0,0,0,0,6

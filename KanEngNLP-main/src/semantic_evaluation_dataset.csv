@@ -1,0 +1,32 @@
+
+sentence1,sentence2,human_similarity
+"Naanu ee movie tumba ishta patte.","I really liked this movie.",5
+"Naanu ee movie tumba ishta patte.","ನನಗೆ ಈ ಸಿನಿಮಾ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು.",5
+"Naanu coffee kudiyuttiddene.","I am drinking coffee.",5
+"Avanu school ge hoguttane.","He goes to school.",5
+"Male baruttide.","It is raining.",5
+"Nange hasivu agide.","I am feeling hungry.",5
+"Nanage Kannada gothu.","I know Kannada.",5
+"Avlu chennagi haaduttale.","She sings beautifully.",5
+"Naanu manege hoguttiddene.","I am going home.",5
+"Indu tumba bisilu ide.","It is very sunny today.",5
+"Naanu ee movie nodide.","I watched this movie.",4
+"Avanu football aaduttane.","He plays football.",4
+"Nange music kelodu ishta.","I enjoy listening to music.",4
+"Avlu college alli oduttale.","She studies in college.",4
+"Bus late agide.","The bus is delayed.",4
+"Naanu oota madide.","I had my lunch.",3
+"Avanu pustaka oduttiddane.","He is writing a letter.",2
+"Nanage tea beku.","I want coffee.",2
+"Indu male baruttide.","Yesterday it rained.",3
+"Avanu Bengaluru alli iddane.","He lives in Mysuru.",2
+"Naanu ee movie ishta patte.","I hate this movie.",2
+"Avlu tumba khushi agiddale.","She is very sad.",2
+"Nange nidde baruttide.","I am feeling energetic.",2
+"Cricket nange ishta.","I enjoy watching football.",3
+"Naanu software engineer.","I work as a teacher.",2
+"Naanu ee movie nodide.","The weather is very hot today.",1
+"Avanu mane alli iddane.","The computer is not working.",1
+"Nange hasivu agide.","The sky is blue.",1
+"Bus stop hatra ide.","I like eating pizza.",1
+"Indu chennagide.","The database query failed.",1
